@@ -1,0 +1,13 @@
+{
+  "name": "volatility-breakout-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "래리 윌리엄스 변동성 돌파 전략 실시간 스캐너 (KOSPI/KOSDAQ)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
